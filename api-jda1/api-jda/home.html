@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JDA Record Management System</title>
+    <!-- bootstrap CSS from CDN -->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+    <!-- custom CSS -->
+    <link href="app/assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Static navbar -->
+    <nav class="navbar navbar-default">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#">JDA System</a>
+            </div>
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <!-- Home -->
+                    <li><a href="home.html">Home</a></li>
+
+                    <!-- Products -->
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Products<span class="caret"></span></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#" class='read-product-button'>Product List</a></li>
+                            <li><a href="#" class='create-product-button'>Add New Product</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Categories -->
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Categories<span class="caret"></span></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#" class='read-category-button'>Category List</a></li>
+                            <li><a href="#" class='create-category-button'>Add New Category</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Transactions -->
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Transactions<span class="caret"></span></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#" class='read-transaction-button'>Transactions List</a></li>
+                            <li><a href="#" class='create-transaction-button'>Add New Transaction</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- JDA Users -->
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Users<span class="caret"></span></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#" class='read-user-button-JDA'>User List</a></li>
+                            <li><a href="#" class='create-user-button-JDA'>Add New User</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Logout -->
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="#" class='logout-user-button'>Log-Out</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="app"></div>
+
+    <!-- jQuery library from CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- bootstrap JavaScript from CDN -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <!-- bootbox for confirm pop up from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.5.2/bootbox.min.js"></script>
+
+    <!-- app js script -->
+    <script src="app/app.js"></script>
+
+    <!-- home page scripts -->
+    <script src="app/home/home-page.js"></script>
+    <script src="app/home/logout.js"></script>
+
+    <!-- product scripts -->
+    <script src="app/products/read-all-prod.js"></script>
+    <script src="app/products/create-prod.js"></script>
+    <script src="app/products/read-one-prod.js"></script>
+    <script src="app/products/update-prod.js"></script>
+    <script src="app/products/delete-prod.js"></script>
+    <script src="app/products/products.js"></script>
+    <script src="app/products/search-prod.js"></script>
+
+    <!-- category scripts -->
+    <script src="app/categories/read-all-cat.js"></script>
+    <script src="app/categories/create-cat.js"></script>
+    <script src="app/categories/read-one-cat.js"></script>
+    <script src="app/categories/update-cat.js"></script>
+    <script src="app/categories/delete-cat.js"></script>
+    <script src="app/categories/categories.js"></script>
+    <script src="app/categories/search-cat.js"></script>
+
+    <!-- transactions scripts -->
+    <script src="app/transactions/create-trans.js"></script>
+    <script src="app/transactions/read-all-trans.js"></script>
+    <script src="app/transactions/read-one-trans.js"></script>
+    <script src="app/transactions/update-trans.js"></script>
+    <script src="app/transactions/delete-trans.js"></script>
+    <script src="app/transactions/search-trans.js"></script>
+    <script src="app/transactions/transactions.js"></script>
+
+    <!-- JDA Users scripts -->
+    <script src="app/users-list/read-all-user.js"></script>
+    <script src="app/users-list/read-one-user.js"></script>
+    <script src="app/users-list/create-user.js"></script>
+    <script src="app/users-list/update-user.js"></script>
+    <script src="app/users-list/delete-user.js"></script>
+    <script src="app/users-list/search-user.js"></script>
+    <script src="app/users-list/users.js"></script>
+</body>
+</html>
